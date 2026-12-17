@@ -67,7 +67,7 @@ flowchart LR
 ### 1. 准备配置
 
 ```bash
-git clone https://github.com/YOUR_ACCOUNT/XeFLow-ERP.git
+git clone https://github.com/xeqtion/XeFLow-ERP.git
 cd XeFLow-ERP
 cp .env.example .env
 ```
